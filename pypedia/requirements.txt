@@ -36,7 +36,7 @@ openpyxl==3.1.5                      # XLSX
 
 # —— 中文分词 / 并发安全 ——
 jieba==0.42.1                        # 中文分词（BM25 tokenizer + TF-IDF 主题提取）
-filelock==3.20.3                     # sources.json 跨进程并发写（Windows 无 fcntl）
+filelock==4.3.0                     # sources.json 跨进程并发写（Windows 无 fcntl）
 
 # —— 配置 / CLI / 服务 ——
 pydantic==2.14.1
